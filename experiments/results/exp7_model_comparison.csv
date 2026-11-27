@@ -1,0 +1,4 @@
+model_name,format,file_size_bytes,load_time_ms,meshes,vertices,triangles,unique_morph_targets,supports_morph_targets,supports_head_rotation
+metaHumanHead_52shapekeys_01.fbx,FBX,8127180,251.06979999691248,4,29835,59426,51,True,True
+reference_morph_head.glb,GLB,1280,2.065500011667609,1,4,4,3,True,True
+reference_static_head.obj,OBJ,146,1.4900000533089042,1,4,4,0,False,True
